@@ -1,0 +1,652 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 63;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		051EE63E2F0D5EF9EDFC261D /* FamilyControls.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2E1A0E237D009897C46FCD00 /* FamilyControls.framework */; };
+		05C39C3DCB3308B80AD74A21 /* FeatureFlags.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD6B3C6E3B207B8F913409F3 /* FeatureFlags.swift */; };
+		0B3D3F0BBFBAB41C311D4F2D /* AppStateStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED8598CE565BD3C0DBF05D49 /* AppStateStore.swift */; };
+		0EDF3C9D2C87CC9DB9412E5E /* BetterLoopAppHolder.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0FD1E26039E39C810887BEE /* BetterLoopAppHolder.swift */; };
+		1A34E1A5D01AAA7EA10FB0EA /* BetterLoopAppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB0BBA74D6DAB94E6AE8CB04 /* BetterLoopAppState.swift */; };
+		23F942603A907A1F217A0B83 /* QuestListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FD8940CBEBFEC4643D8E1AC /* QuestListView.swift */; };
+		243EA1ED34918054D164291B /* NudgeTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D7A21E812C4D21A4C1F6F0B /* NudgeTypes.swift */; };
+		385A4D75B17793D2B7AFF678 /* DeviceActivityMonitorService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 617A418660072C1FF34B1700 /* DeviceActivityMonitorService.swift */; };
+		424DAAC3EB38F6611CB8AC07 /* BetterLoopApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C373F7F02EFD3EECA3B37A91 /* BetterLoopApp.swift */; };
+		44EB9A2A436E22DC405AAD08 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 228E170705EE2383E2C64717 /* MainTabView.swift */; };
+		4F0149DE351FB8A0B258D7E5 /* OnboardingHowItWorksView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 824B0EF2135F3AE86DA3D153 /* OnboardingHowItWorksView.swift */; };
+		55EE42EEECF3F2C63F0A236F /* OnboardingFlow.swift in Sources */ = {isa = PBXBuildFile; fileRef = E851D5EA647093FC8D808B7E /* OnboardingFlow.swift */; };
+		5C45D4E272169684D68447C8 /* UsageTrackingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3B75CAC7AA127AF54F69767 /* UsageTrackingService.swift */; };
+		667631359F52071A51DECB2F /* QuestDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 474F9CBB6E89E5003670BE21 /* QuestDetailView.swift */; };
+		700BAF59BAF81DD9D0D3D240 /* BetterLoopModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F67FB350A0E1DCDA4F644D9 /* BetterLoopModels.swift */; };
+		78EE3A71C1DF2006D9736873 /* ProgressScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA623639A00C8151F0D2FB90 /* ProgressScreen.swift */; };
+		80108C23A37CF1EB80CAFCC0 /* OnboardingAppSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE4CE12E66B26E8CD32FAE37 /* OnboardingAppSelectionView.swift */; };
+		832B6543602F0960458A297D /* UsageDataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9FDB14D466EBFBD4040B38A /* UsageDataStore.swift */; };
+		850F3878EE63467464726F43 /* UsageDataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2B4C90937E89FCA2860EF5D /* UsageDataStore.swift */; };
+		946F603144DC9E1CD42426BF /* OnboardingWelcomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E27591388D4955BA34681A3E /* OnboardingWelcomeView.swift */; };
+		994834E997F8FA951A191091 /* PermissionInstructionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AF096973C292237507BB909 /* PermissionInstructionsView.swift */; };
+		A3B1803A83DF48488EA11D68 /* UserPreferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16882FB941054BC9E7997E27 /* UserPreferences.swift */; };
+		CE67FE1BBA1423A73BF9C44C /* NudgeManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F43040FED757646EB0A1FD0 /* NudgeManager.swift */; };
+		CEFD4DC63D3149A87435B399 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF56444B0E630D79EB5E94CB /* Theme.swift */; };
+		CF7C44A1E3C585DDF520355E /* DeviceActivity.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = ED7C479393B79618F9018AA6 /* DeviceActivity.framework */; };
+		D277AF43E7DBC67B64D21287 /* OnboardingFocusView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBB41476244AE79EEF60DCC2 /* OnboardingFocusView.swift */; };
+		DBF9ADC5E4650ECD603346F9 /* NudgeBackgroundScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFA82040ACD9F93CFF4A4A56 /* NudgeBackgroundScheduler.swift */; };
+		DDAA8AD1397CC0E3A6416D2D /* SettingsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 275B4A7AEC655222ED049DD9 /* SettingsScreen.swift */; };
+		E5AB6E84D9FD526906BAA55E /* DeviceActivityMonitorExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = A622BEA142C54B0DECAB66F0 /* DeviceActivityMonitorExtension.swift */; };
+		E815DAA71483CD34CEADD49B /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 252B0EC8CB738BC8DB722778 /* HomeView.swift */; };
+		F38FCA5175413F50D0EA79CB /* NudgeScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EACC2A555F3355A2179A8E5 /* NudgeScheduler.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		16882FB941054BC9E7997E27 /* UserPreferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserPreferences.swift; sourceTree = "<group>"; };
+		1F43040FED757646EB0A1FD0 /* NudgeManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NudgeManager.swift; sourceTree = "<group>"; };
+		2129A02A7B7128655D8DF7F7 /* MonitorExt.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = MonitorExt.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		228E170705EE2383E2C64717 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		252B0EC8CB738BC8DB722778 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		275B4A7AEC655222ED049DD9 /* SettingsScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsScreen.swift; sourceTree = "<group>"; };
+		2E1A0E237D009897C46FCD00 /* FamilyControls.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = FamilyControls.framework; path = System/Library/Frameworks/FamilyControls.framework; sourceTree = SDKROOT; };
+		474F9CBB6E89E5003670BE21 /* QuestDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestDetailView.swift; sourceTree = "<group>"; };
+		617A418660072C1FF34B1700 /* DeviceActivityMonitorService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceActivityMonitorService.swift; sourceTree = "<group>"; };
+		6EACC2A555F3355A2179A8E5 /* NudgeScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NudgeScheduler.swift; sourceTree = "<group>"; };
+		824B0EF2135F3AE86DA3D153 /* OnboardingHowItWorksView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingHowItWorksView.swift; sourceTree = "<group>"; };
+		8FD8940CBEBFEC4643D8E1AC /* QuestListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestListView.swift; sourceTree = "<group>"; };
+		91C1445F202FB5C07EE57E9B /* MonitorExt.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MonitorExt.entitlements; sourceTree = "<group>"; };
+		9AF096973C292237507BB909 /* PermissionInstructionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionInstructionsView.swift; sourceTree = "<group>"; };
+		9D7A21E812C4D21A4C1F6F0B /* NudgeTypes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NudgeTypes.swift; sourceTree = "<group>"; };
+		9F67FB350A0E1DCDA4F644D9 /* BetterLoopModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BetterLoopModels.swift; sourceTree = "<group>"; };
+		A622BEA142C54B0DECAB66F0 /* DeviceActivityMonitorExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceActivityMonitorExtension.swift; sourceTree = "<group>"; };
+		AA623639A00C8151F0D2FB90 /* ProgressScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressScreen.swift; sourceTree = "<group>"; };
+		AE4CE12E66B26E8CD32FAE37 /* OnboardingAppSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingAppSelectionView.swift; sourceTree = "<group>"; };
+		B0FD1E26039E39C810887BEE /* BetterLoopAppHolder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BetterLoopAppHolder.swift; sourceTree = "<group>"; };
+		B2B4C90937E89FCA2860EF5D /* UsageDataStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageDataStore.swift; sourceTree = "<group>"; };
+		BF56444B0E630D79EB5E94CB /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		C373F7F02EFD3EECA3B37A91 /* BetterLoopApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BetterLoopApp.swift; sourceTree = "<group>"; };
+		C9FDB14D466EBFBD4040B38A /* UsageDataStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageDataStore.swift; sourceTree = "<group>"; };
+		CB0BBA74D6DAB94E6AE8CB04 /* BetterLoopAppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BetterLoopAppState.swift; sourceTree = "<group>"; };
+		CD6B3C6E3B207B8F913409F3 /* FeatureFlags.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeatureFlags.swift; sourceTree = "<group>"; };
+		D0198CFEC390AE1C3DB23A0A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		D98CB5DEFEC2D9CF0244A8A6 /* BetterLoop.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BetterLoop.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DFA82040ACD9F93CFF4A4A56 /* NudgeBackgroundScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NudgeBackgroundScheduler.swift; sourceTree = "<group>"; };
+		E27591388D4955BA34681A3E /* OnboardingWelcomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingWelcomeView.swift; sourceTree = "<group>"; };
+		E851D5EA647093FC8D808B7E /* OnboardingFlow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingFlow.swift; sourceTree = "<group>"; };
+		ED7C479393B79618F9018AA6 /* DeviceActivity.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = DeviceActivity.framework; path = System/Library/Frameworks/DeviceActivity.framework; sourceTree = SDKROOT; };
+		ED8598CE565BD3C0DBF05D49 /* AppStateStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStateStore.swift; sourceTree = "<group>"; };
+		F3B75CAC7AA127AF54F69767 /* UsageTrackingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageTrackingService.swift; sourceTree = "<group>"; };
+		FBB41476244AE79EEF60DCC2 /* OnboardingFocusView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingFocusView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F64B08F821A371124897438C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				051EE63E2F0D5EF9EDFC261D /* FamilyControls.framework in Frameworks */,
+				CF7C44A1E3C585DDF520355E /* DeviceActivity.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		058EE95EBE2615FEA0CFFC73 /* Application */ = {
+			isa = PBXGroup;
+			children = (
+				C373F7F02EFD3EECA3B37A91 /* BetterLoopApp.swift */,
+			);
+			path = Application;
+			sourceTree = "<group>";
+		};
+		0925D0B116B8EBF5128547FB /* State */ = {
+			isa = PBXGroup;
+			children = (
+				CB0BBA74D6DAB94E6AE8CB04 /* BetterLoopAppState.swift */,
+			);
+			path = State;
+			sourceTree = "<group>";
+		};
+		092F0CB2E7833ED7A7243F72 /* Nudges */ = {
+			isa = PBXGroup;
+			children = (
+				B0FD1E26039E39C810887BEE /* BetterLoopAppHolder.swift */,
+				DFA82040ACD9F93CFF4A4A56 /* NudgeBackgroundScheduler.swift */,
+				1F43040FED757646EB0A1FD0 /* NudgeManager.swift */,
+				6EACC2A555F3355A2179A8E5 /* NudgeScheduler.swift */,
+				9D7A21E812C4D21A4C1F6F0B /* NudgeTypes.swift */,
+			);
+			path = Nudges;
+			sourceTree = "<group>";
+		};
+		111EA3255D90B719D2336901 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				AE4CE12E66B26E8CD32FAE37 /* OnboardingAppSelectionView.swift */,
+				E851D5EA647093FC8D808B7E /* OnboardingFlow.swift */,
+				FBB41476244AE79EEF60DCC2 /* OnboardingFocusView.swift */,
+				824B0EF2135F3AE86DA3D153 /* OnboardingHowItWorksView.swift */,
+				E27591388D4955BA34681A3E /* OnboardingWelcomeView.swift */,
+				9AF096973C292237507BB909 /* PermissionInstructionsView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		21204D0B805A5C6D10F32C8D /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				058EE95EBE2615FEA0CFFC73 /* Application */,
+				9F6CFDDCC02BFC1DE3EF0830 /* Models */,
+				34C79C49023B30F6E0F208E4 /* Persistence */,
+				7A7AB887AE46E4188D130F66 /* Services */,
+				0925D0B116B8EBF5128547FB /* State */,
+				25DD491CEF0CE1700900DE5A /* Views */,
+			);
+			name = Sources;
+			path = App/Sources;
+			sourceTree = "<group>";
+		};
+		25DD491CEF0CE1700900DE5A /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				E31E6394FF8E65A99E255511 /* Main */,
+				111EA3255D90B719D2336901 /* Onboarding */,
+				DF06A1652A8916B0F928681B /* Shared */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		27505ACFC146841330CFD38B /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				252B0EC8CB738BC8DB722778 /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		2B50FA113C6EA21EFBDCD1D5 = {
+			isa = PBXGroup;
+			children = (
+				5388F8826CD8E8215133C6D4 /* MonitorExt */,
+				21204D0B805A5C6D10F32C8D /* Sources */,
+				D53427B778E058DC919630EC /* Frameworks */,
+				83B826900BFFEFBAF10F35E5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		34C79C49023B30F6E0F208E4 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				ED8598CE565BD3C0DBF05D49 /* AppStateStore.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		5388F8826CD8E8215133C6D4 /* MonitorExt */ = {
+			isa = PBXGroup;
+			children = (
+				A622BEA142C54B0DECAB66F0 /* DeviceActivityMonitorExtension.swift */,
+				D0198CFEC390AE1C3DB23A0A /* Info.plist */,
+				91C1445F202FB5C07EE57E9B /* MonitorExt.entitlements */,
+				B2B4C90937E89FCA2860EF5D /* UsageDataStore.swift */,
+			);
+			path = MonitorExt;
+			sourceTree = "<group>";
+		};
+		5588469D078EBE0D066C7D40 /* Quests */ = {
+			isa = PBXGroup;
+			children = (
+				474F9CBB6E89E5003670BE21 /* QuestDetailView.swift */,
+				8FD8940CBEBFEC4643D8E1AC /* QuestListView.swift */,
+			);
+			path = Quests;
+			sourceTree = "<group>";
+		};
+		7A7AB887AE46E4188D130F66 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				092F0CB2E7833ED7A7243F72 /* Nudges */,
+				C4F0B46C31AFF48F110C4BC5 /* UsageTracking */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		83B826900BFFEFBAF10F35E5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D98CB5DEFEC2D9CF0244A8A6 /* BetterLoop.app */,
+				2129A02A7B7128655D8DF7F7 /* MonitorExt.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9F6CFDDCC02BFC1DE3EF0830 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				9F67FB350A0E1DCDA4F644D9 /* BetterLoopModels.swift */,
+				CD6B3C6E3B207B8F913409F3 /* FeatureFlags.swift */,
+				16882FB941054BC9E7997E27 /* UserPreferences.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		C4F0B46C31AFF48F110C4BC5 /* UsageTracking */ = {
+			isa = PBXGroup;
+			children = (
+				617A418660072C1FF34B1700 /* DeviceActivityMonitorService.swift */,
+				C9FDB14D466EBFBD4040B38A /* UsageDataStore.swift */,
+				F3B75CAC7AA127AF54F69767 /* UsageTrackingService.swift */,
+			);
+			path = UsageTracking;
+			sourceTree = "<group>";
+		};
+		CC76C17AFF325BC37A14E0D9 /* Progress */ = {
+			isa = PBXGroup;
+			children = (
+				AA623639A00C8151F0D2FB90 /* ProgressScreen.swift */,
+			);
+			path = Progress;
+			sourceTree = "<group>";
+		};
+		D53427B778E058DC919630EC /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				ED7C479393B79618F9018AA6 /* DeviceActivity.framework */,
+				2E1A0E237D009897C46FCD00 /* FamilyControls.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		DF06A1652A8916B0F928681B /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				BF56444B0E630D79EB5E94CB /* Theme.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		E31E6394FF8E65A99E255511 /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				228E170705EE2383E2C64717 /* MainTabView.swift */,
+				27505ACFC146841330CFD38B /* Home */,
+				CC76C17AFF325BC37A14E0D9 /* Progress */,
+				5588469D078EBE0D066C7D40 /* Quests */,
+				FB1B0824F1BDA7BE7C0EFE3E /* Settings */,
+			);
+			path = Main;
+			sourceTree = "<group>";
+		};
+		FB1B0824F1BDA7BE7C0EFE3E /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				275B4A7AEC655222ED049DD9 /* SettingsScreen.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4048DAF269B8FF8D7994B14B /* MonitorExt */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9FCF41821D1802D94DB8BAE1 /* Build configuration list for PBXNativeTarget "MonitorExt" */;
+			buildPhases = (
+				E57D2EE5289754D2452B68E3 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MonitorExt;
+			packageProductDependencies = (
+			);
+			productName = MonitorExt;
+			productReference = 2129A02A7B7128655D8DF7F7 /* MonitorExt.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		E63466A2156C471FCEB34BFF /* BetterLoop */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FB7CC9144D57F83CD8967A7E /* Build configuration list for PBXNativeTarget "BetterLoop" */;
+			buildPhases = (
+				6EDA2C70A9A4C8A48493DE6D /* Sources */,
+				F64B08F821A371124897438C /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BetterLoop;
+			packageProductDependencies = (
+			);
+			productName = BetterLoop;
+			productReference = D98CB5DEFEC2D9CF0244A8A6 /* BetterLoop.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BEEA72DDB2B150370CFA732A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					4048DAF269B8FF8D7994B14B = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = DA96CB5660F13A8566BEA88F /* Build configuration list for PBXProject "BetterLoop" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 2B50FA113C6EA21EFBDCD1D5;
+			minimizedProjectReferenceProxies = 1;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E63466A2156C471FCEB34BFF /* BetterLoop */,
+				4048DAF269B8FF8D7994B14B /* MonitorExt */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6EDA2C70A9A4C8A48493DE6D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0B3D3F0BBFBAB41C311D4F2D /* AppStateStore.swift in Sources */,
+				424DAAC3EB38F6611CB8AC07 /* BetterLoopApp.swift in Sources */,
+				0EDF3C9D2C87CC9DB9412E5E /* BetterLoopAppHolder.swift in Sources */,
+				1A34E1A5D01AAA7EA10FB0EA /* BetterLoopAppState.swift in Sources */,
+				700BAF59BAF81DD9D0D3D240 /* BetterLoopModels.swift in Sources */,
+				385A4D75B17793D2B7AFF678 /* DeviceActivityMonitorService.swift in Sources */,
+				05C39C3DCB3308B80AD74A21 /* FeatureFlags.swift in Sources */,
+				E815DAA71483CD34CEADD49B /* HomeView.swift in Sources */,
+				44EB9A2A436E22DC405AAD08 /* MainTabView.swift in Sources */,
+				DBF9ADC5E4650ECD603346F9 /* NudgeBackgroundScheduler.swift in Sources */,
+				CE67FE1BBA1423A73BF9C44C /* NudgeManager.swift in Sources */,
+				F38FCA5175413F50D0EA79CB /* NudgeScheduler.swift in Sources */,
+				243EA1ED34918054D164291B /* NudgeTypes.swift in Sources */,
+				80108C23A37CF1EB80CAFCC0 /* OnboardingAppSelectionView.swift in Sources */,
+				55EE42EEECF3F2C63F0A236F /* OnboardingFlow.swift in Sources */,
+				D277AF43E7DBC67B64D21287 /* OnboardingFocusView.swift in Sources */,
+				4F0149DE351FB8A0B258D7E5 /* OnboardingHowItWorksView.swift in Sources */,
+				946F603144DC9E1CD42426BF /* OnboardingWelcomeView.swift in Sources */,
+				994834E997F8FA951A191091 /* PermissionInstructionsView.swift in Sources */,
+				78EE3A71C1DF2006D9736873 /* ProgressScreen.swift in Sources */,
+				667631359F52071A51DECB2F /* QuestDetailView.swift in Sources */,
+				23F942603A907A1F217A0B83 /* QuestListView.swift in Sources */,
+				DDAA8AD1397CC0E3A6416D2D /* SettingsScreen.swift in Sources */,
+				CEFD4DC63D3149A87435B399 /* Theme.swift in Sources */,
+				832B6543602F0960458A297D /* UsageDataStore.swift in Sources */,
+				5C45D4E272169684D68447C8 /* UsageTrackingService.swift in Sources */,
+				A3B1803A83DF48488EA11D68 /* UserPreferences.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E57D2EE5289754D2452B68E3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E5AB6E84D9FD526906BAA55E /* DeviceActivityMonitorExtension.swift in Sources */,
+				850F3878EE63467464726F43 /* UsageDataStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		09D10E40E041A82AAEF238DE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = BetterLoop.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = 7QS7ZBGVSY;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PLATFORM_DIR)/Developer/Library/Frameworks",
+					"$(SDKROOT)/System/Library/Frameworks",
+				);
+				INFOPLIST_FILE = App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.betterloop.BetterLoop;
+				PRODUCT_NAME = BetterLoop;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		0F826FEC7921A5A2EFC922E8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		149EE2321B0243EBB82D219D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = BetterLoop.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = 7QS7ZBGVSY;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PLATFORM_DIR)/Developer/Library/Frameworks",
+					"$(SDKROOT)/System/Library/Frameworks",
+				);
+				INFOPLIST_FILE = App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.betterloop.BetterLoop;
+				PRODUCT_NAME = BetterLoop;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		44BC9D4634C338340F9F3DAB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = MonitorExt/MonitorExt.entitlements;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = MonitorExt/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.betterloop.MonitorExt;
+				PRODUCT_NAME = MonitorExt;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		9573CCF77412189B88FA3EDF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = MonitorExt/MonitorExt.entitlements;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = MonitorExt/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.betterloop.MonitorExt;
+				PRODUCT_NAME = MonitorExt;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AAEDF0A13CA6B55582312D22 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9FCF41821D1802D94DB8BAE1 /* Build configuration list for PBXNativeTarget "MonitorExt" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9573CCF77412189B88FA3EDF /* Debug */,
+				44BC9D4634C338340F9F3DAB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DA96CB5660F13A8566BEA88F /* Build configuration list for PBXProject "BetterLoop" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AAEDF0A13CA6B55582312D22 /* Debug */,
+				0F826FEC7921A5A2EFC922E8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FB7CC9144D57F83CD8967A7E /* Build configuration list for PBXNativeTarget "BetterLoop" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				09D10E40E041A82AAEF238DE /* Debug */,
+				149EE2321B0243EBB82D219D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BEEA72DDB2B150370CFA732A /* Project object */;
+}

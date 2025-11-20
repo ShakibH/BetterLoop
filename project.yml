@@ -1,0 +1,56 @@
+name: BetterLoop
+options:
+  bundleIdPrefix: com.betterloop
+  deploymentTarget:
+    iOS: 17.0
+targets:
+  BetterLoop:
+    type: application
+    platform: iOS
+    deploymentTarget: 17.0
+    sources:
+      - path: App/Sources
+    resources:
+      - path: Resources
+    dependencies:
+      - sdk: FamilyControls.framework
+      - sdk: DeviceActivity.framework
+    settings:
+      base:
+        PRODUCT_NAME: BetterLoop
+        INFOPLIST_FILE: App/Info.plist
+        CODE_SIGN_ENTITLEMENTS: BetterLoop.entitlements
+        DEVELOPMENT_TEAM: ""
+        SWIFT_VERSION: "5.0"
+        FRAMEWORK_SEARCH_PATHS:
+          - $(inherited)
+          - $(PLATFORM_DIR)/Developer/Library/Frameworks
+          - $(SDKROOT)/System/Library/Frameworks
+        ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES: YES
+      configs:
+        Debug:
+          DEVELOPMENT_TEAM: ""
+        Release:
+          DEVELOPMENT_TEAM: ""
+    scheme:
+      testTargets: []
+  
+  MonitorExt:
+    type: app-extension
+    platform: iOS
+    deploymentTarget: 17.0
+    sources:
+      - path: MonitorExt
+    settings:
+      base:
+        PRODUCT_NAME: MonitorExt
+        PRODUCT_BUNDLE_IDENTIFIER: com.betterloop.MonitorExt
+        INFOPLIST_FILE: MonitorExt/Info.plist
+        CODE_SIGN_ENTITLEMENTS: MonitorExt/MonitorExt.entitlements
+        DEVELOPMENT_TEAM: ""
+        SWIFT_EMIT_LOC_STRINGS: YES
+      configs:
+        Debug:
+          DEVELOPMENT_TEAM: ""
+        Release:
+          DEVELOPMENT_TEAM: ""
